@@ -12,7 +12,7 @@
 <a href="https://www.linkedin.com/in/kamlesh-suthar-531077397">
 <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
-<a href="https://github.com/YOUR_USERNAME">
+<a href="https://github.com/sutharkamlesh6514-droid">
 <img src="https://img.shields.io/badge/GitHub-Portfolio-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
@@ -215,13 +215,13 @@ Evaluating sales trends, revenue performance, product contribution, and business
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&bg_color=09090B&title_color=60A5FA&icon_color=60A5FA&text_color=CBD5E1" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=sutharkamlesh6514-droid&show_icons=true&theme=tokyonight&hide_border=true&bg_color=09090B&title_color=60A5FA&icon_color=60A5FA&text_color=CBD5E1" />
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true&bg_color=09090B&title_color=60A5FA&text_color=CBD5E1" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sutharkamlesh6514-droid&layout=compact&theme=tokyonight&hide_border=true&bg_color=09090B&title_color=60A5FA&text_color=CBD5E1" />
 
 <br/>
 
-<img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight&hide_border=true&background=09090B&ring=60A5FA&fire=60A5FA&currStreakLabel=60A5FA" />
+<img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=sutharkamlesh6514-droid&theme=tokyonight&hide_border=true&background=09090B&ring=60A5FA&fire=60A5FA&currStreakLabel=60A5FA" />
 
 </div>
 
@@ -231,7 +231,7 @@ Evaluating sales trends, revenue performance, product contribution, and business
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&bg_color=09090B&color=60A5FA&line=2563EB&point=FFFFFF&area=true&hide_border=true" width="100%" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=sutharkamlesh6514-droid&bg_color=09090B&color=60A5FA&line=2563EB&point=FFFFFF&area=true&hide_border=true" width="100%" />
 
 </div>
 
