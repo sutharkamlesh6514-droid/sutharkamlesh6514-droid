@@ -1,95 +1,127 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090B,50:172554,100:2563EB&height=220&section=header&text=KAMLESH%20SUTHAR&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=DATA%20ANALYST%20%7C%20INSIGHT%20DRIVEN%20THINKER&descSize=15&descAlignY=58&animation=fadeIn" width="100%" />
-
-<a href="https://readme-typing-svg.demolab.com">
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&pause=1000&color=60A5FA&center=true&vCenter=true&width=650&lines=Turning+Raw+Data+Into+Meaningful+Insights;Exploring+Patterns+%26+Business+Intelligence;Building+Data-Driven+Solutions;Learning%2C+Analyzing+%26+Growing" alt="Typing SVG" />
-</a>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0B1120&height=190&section=header&text=KAMLESH%20SUTHAR&fontSize=48&fontColor=E2E8F0&fontAlignY=42&desc=DATA%20ANALYST%20%20%7C%20%20BUSINESS%20INTELLIGENCE&descSize=13&descColor=38BDF8&descAlignY=65&animation=fadeIn" />
 
 <br/>
 
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=650&lines=ANALYZE.+UNDERSTAND.+TRANSFORM.;Turning+Complex+Data+Into+Clear+Insights.;Discovering+Patterns+Behind+Business+Decisions.;Building+Intelligent+Data+Solutions." />
+
+<br/><br/>
+
 <a href="https://www.linkedin.com/in/kamlesh-suthar-531077397">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+<img src="https://img.shields.io/badge/LINKEDIN-0F172A?style=flat-square&logo=linkedin&logoColor=38BDF8" />
 </a>
+&nbsp;
 <a href="https://github.com/sutharkamlesh6514-droid">
-<img src="https://img.shields.io/badge/GitHub-Portfolio-181717?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/GITHUB-0F172A?style=flat-square&logo=github&logoColor=white" />
 </a>
+
+<br/><br/>
+
+<sub>DATA • INSIGHTS • STRATEGY • IMPACT</sub>
 
 </div>
 
 ---
-
-## ◈ ABOUT ME
-
-Hello! I'm **Suthar Kamlesh R**, an aspiring Data Analyst passionate about transforming raw data into meaningful insights and business solutions.
-
-I enjoy exploring datasets, identifying hidden patterns, understanding business problems, and communicating insights through compelling visualizations and interactive dashboards.
-
-My approach combines analytical thinking, statistical understanding, data visualization, and business intelligence to turn complex information into clear and actionable decisions.
-
-- ◈ Passionate about Data Analytics and Business Intelligence.
-- ◈ Interested in solving real-world business problems.
-- ◈ Skilled in data cleaning, exploration, and visualization.
-- ◈ Focused on building meaningful, data-driven projects.
-- ◈ Always learning and improving my analytical skills.
-
-> "Data becomes powerful when insights turn into action."
-
----
-
-## ◈ TECHNICAL SKILLS & TOOLS
 
 <div align="center">
 
-### Programming & Data Analysis
+# 01 / THE ANALYST
 
-<img src="https://skillicons.dev/icons?i=python,mysql" />
-
-### Data Analytics & Visualization
-
-<img src="https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" />
-<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
-<img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white" />
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
-<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge&logo=python&logoColor=white" />
-
-### Development & Productivity
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode" />
+*Making data meaningful.*
 
 </div>
 
+I'm **Kamlesh Suthar**, an aspiring Data Analyst with a strong interest in business intelligence, statistical analysis, and data-driven decision-making.
+
+I believe data analysis is not just about numbers, charts, or dashboards. It's about understanding business problems, discovering meaningful patterns, and transforming information into insights that support better decisions.
+
+My analytical approach focuses on:
+
+- **Understand** — Define business problems and analytical objectives.
+- **Explore** — Investigate datasets and discover hidden patterns.
+- **Analyze** — Apply statistical methods and analytical techniques.
+- **Visualize** — Communicate findings through meaningful dashboards.
+- **Recommend** — Translate insights into actionable business strategies.
+
+> "Behind every dataset, there is a story waiting to be discovered."
+
 ---
 
-## ◈ AREAS OF EXPERTISE
+<div align="center">
+
+# 02 / TECHNICAL ARSENAL
+
+*Tools and technologies I work with.*
+
+</div>
+
+### DATA ANALYSIS & PROGRAMMING
+
+<p>
+<img src="https://img.shields.io/badge/Python-0F172A?style=for-the-badge&logo=python&logoColor=38BDF8" />
+<img src="https://img.shields.io/badge/Pandas-0F172A?style=for-the-badge&logo=pandas&logoColor=white" />
+<img src="https://img.shields.io/badge/NumPy-0F172A?style=for-the-badge&logo=numpy&logoColor=38BDF8" />
+<img src="https://img.shields.io/badge/SQL-0F172A?style=for-the-badge&logo=mysql&logoColor=38BDF8" />
+</p>
+
+### BUSINESS INTELLIGENCE & VISUALIZATION
+
+<p>
+<img src="https://img.shields.io/badge/Power_BI-0F172A?style=for-the-badge&logo=powerbi&logoColor=FACC15" />
+<img src="https://img.shields.io/badge/Tableau-0F172A?style=for-the-badge&logo=tableau&logoColor=60A5FA" />
+<img src="https://img.shields.io/badge/Excel-0F172A?style=for-the-badge&logo=microsoftexcel&logoColor=22C55E" />
+<img src="https://img.shields.io/badge/Matplotlib-0F172A?style=for-the-badge&logo=python&logoColor=38BDF8" />
+<img src="https://img.shields.io/badge/Seaborn-0F172A?style=for-the-badge&logo=python&logoColor=38BDF8" />
+</p>
+
+### DEVELOPMENT ENVIRONMENT
+
+<p>
+<img src="https://img.shields.io/badge/Git-0F172A?style=for-the-badge&logo=git&logoColor=F97316" />
+<img src="https://img.shields.io/badge/GitHub-0F172A?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/VS_Code-0F172A?style=for-the-badge&logo=visualstudiocode&logoColor=38BDF8" />
+</p>
+
+---
+
+<div align="center">
+
+# 03 / AREAS OF EXPERTISE
+
+*From raw information to business intelligence.*
+
+</div>
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 01. Analytics Foundations
+**01 — ANALYTICS FOUNDATIONS**
+
+Understanding business problems and establishing analytical direction.
 
 - End-to-End Analytics Lifecycle
 - Business KPI Development
-- Customer Acquisition & Retention
+- Acquisition & Retention Analysis
 - Churn & Customer Lifetime Value
-- Descriptive & Predictive Analytics
+- Descriptive, Diagnostic & Predictive Analytics
 - Data Governance & Ethics
 
 </td>
 <td width="50%" valign="top">
 
-### 02. Data Wrangling
+**02 — DATA WRANGLING**
+
+Transforming inconsistent datasets into reliable analytical information.
 
 - Advanced Excel & Power Query
-- Data Cleaning with Pandas
-- Missing Value Handling
-- Data Transformation
-- DateTime Manipulation
-- Data Quality Assurance
+- Pandas Data Cleaning
+- Missing Values & Anomaly Handling
+- Data Parsing & Type Conversion
+- Pivoting & Data Reshaping
+- Automated Quality Checks
 
 </td>
 </tr>
@@ -97,26 +129,30 @@ My approach combines analytical thinking, statistical understanding, data visual
 <tr>
 <td width="50%" valign="top">
 
-### 03. Exploratory Data Analysis
+**03 — EXPLORATORY DATA ANALYSIS**
 
-- Descriptive Statistics
-- Correlation Analysis
-- Heatmaps & Relationships
+Discovering patterns, relationships, and business opportunities.
+
+- Univariate & Multivariate Analysis
+- Correlation & Heatmaps
+- Statistical Distribution Analysis
 - Outlier Detection
-- Customer Segmentation
 - Cohort & Retention Analysis
+- Customer Segmentation
 
 </td>
 <td width="50%" valign="top">
 
-### 04. Data Visualization
+**04 — DATA VISUALIZATION**
 
-- Power BI Dashboards
-- Tableau Visualizations
-- Data Modeling & DAX
+Turning complex analytical results into understandable visuals.
+
+- Power BI Data Modeling
+- DAX & Relationships
+- Tableau & Interactive Filters
 - Matplotlib & Seaborn
-- Interactive Reporting
-- Visual Storytelling
+- Dashboard Design
+- Executive Reporting
 
 </td>
 </tr>
@@ -124,14 +160,16 @@ My approach combines analytical thinking, statistical understanding, data visual
 <tr>
 <td colspan="2" valign="top">
 
-### 05. Statistics for Analytics
+**05 — STATISTICS FOR ANALYTICS**
 
-- Probability Distributions
-- Central Limit Theorem
+Applying statistical reasoning to validate findings and support decisions.
+
+- Probability & Central Limit Theorem
 - Hypothesis Testing
 - T-Test, ANOVA & Chi-Square
 - A/B Testing
-- Confidence Intervals & Statistical Significance
+- Confidence Intervals
+- Sampling Bias & Statistical Significance
 
 </td>
 </tr>
@@ -139,11 +177,11 @@ My approach combines analytical thinking, statistical understanding, data visual
 
 ---
 
-## ◈ FEATURED PROJECTS
-
 <div align="center">
 
-### Transforming Data Into Decisions
+# 04 / PROJECT LAB
+
+*Where analytical knowledge becomes practical solutions.*
 
 </div>
 
@@ -151,106 +189,107 @@ My approach combines analytical thinking, statistical understanding, data visual
 <tr>
 <td width="50%" valign="top">
 
-### ◇ Project 01
+### 01. SALES INTELLIGENCE
 
-**Business Intelligence Dashboard**
+**Business Performance Analysis**
 
-An interactive dashboard designed to monitor business performance, KPIs, and important trends.
+Analyzing sales performance, revenue trends, product contribution, and key business metrics to identify growth opportunities.
 
-**Tools:** Power BI, DAX, Excel
+`POWER BI` `SQL` `EXCEL`
 
-[Explore Project →](YOUR_PROJECT_LINK)
+[VIEW CASE STUDY ↗](YOUR_PROJECT_LINK)
 
 </td>
 <td width="50%" valign="top">
 
-### ◇ Project 02
+### 02. CUSTOMER ANALYTICS
 
-**Exploratory Data Analysis**
+**Retention & Churn Analysis**
 
-An analytical project focused on identifying patterns, correlations, anomalies, and actionable insights.
+Exploring customer behaviour, retention patterns, churn indicators, and customer segmentation to understand business performance.
 
-**Tools:** Python, Pandas, Seaborn
+`PYTHON` `PANDAS` `STATISTICS`
 
-[Explore Project →](YOUR_PROJECT_LINK)
+[VIEW CASE STUDY ↗](YOUR_PROJECT_LINK)
 
 </td>
 </tr>
-
 <tr>
 <td width="50%" valign="top">
 
-### ◇ Project 03
+### 03. E-COMMERCE ANALYTICS
 
-**Customer Retention & Cohort Analysis**
+**E-Commerce Business Intelligence**
 
-Analyzing customer behavior, retention patterns, churn, and customer segmentation.
+Investigating transactions, customer purchasing behaviour, revenue distribution, and product performance.
 
-**Tools:** Python, SQL, Excel
+`SQL` `POWER BI` `EXCEL`
 
-[Explore Project →](YOUR_PROJECT_LINK)
+[VIEW CASE STUDY ↗](YOUR_PROJECT_LINK)
 
 </td>
 <td width="50%" valign="top">
 
-### ◇ Project 04
+### 04. EXPLORATORY ANALYSIS
 
-**Sales Performance Analysis**
+**Data Discovery & Insights**
 
-Evaluating sales trends, revenue performance, product contribution, and business KPIs.
+Performing comprehensive EDA to identify correlations, anomalies, distributions, and actionable observations.
 
-**Tools:** Excel, Power BI, SQL
+`PYTHON` `PANDAS` `SEABORN`
 
-[Explore Project →](YOUR_PROJECT_LINK)
+[VIEW CASE STUDY ↗](YOUR_PROJECT_LINK)
 
 </td>
 </tr>
 </table>
 
-> Note: Replace these sample projects with your actual completed projects and repository links.
+<sub>Project links are placeholders. Replace them with your actual project repositories when published.</sub>
 
 ---
 
-## ◈ GITHUB ANALYTICS
-
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=sutharkamlesh6514-droid&show_icons=true&theme=tokyonight&hide_border=true&bg_color=09090B&title_color=60A5FA&icon_color=60A5FA&text_color=CBD5E1" />
+# 05 / GITHUB INSIGHTS
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sutharkamlesh6514-droid&layout=compact&theme=tokyonight&hide_border=true&bg_color=09090B&title_color=60A5FA&text_color=CBD5E1" />
+*Consistency, experimentation, and continuous improvement.*
 
 <br/>
 
-<img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=sutharkamlesh6514-droid&theme=tokyonight&hide_border=true&background=09090B&ring=60A5FA&fire=60A5FA&currStreakLabel=60A5FA" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=sutharkamlesh6514-droid&show_icons=true&hide_border=true&bg_color=0B1120&title_color=38BDF8&icon_color=2DD4BF&text_color=CBD5E1&rank_icon=github" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sutharkamlesh6514-droid&layout=compact&hide_border=true&bg_color=0B1120&title_color=38BDF8&text_color=CBD5E1" />
+
+<br/><br/>
+
+<img width="90%" src="https://github-readme-activity-graph.vercel.app/graph?username=sutharkamlesh6514-droid&bg_color=0B1120&color=38BDF8&line=2DD4BF&point=FFFFFF&area=true&hide_border=true" />
 
 </div>
 
 ---
 
-## ◈ CONTRIBUTION ACTIVITY
-
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=sutharkamlesh6514-droid&bg_color=09090B&color=60A5FA&line=2563EB&point=FFFFFF&area=true&hide_border=true" width="100%" />
+# 06 / CONNECT & COLLABORATE
 
-</div>
+*Good ideas begin with meaningful conversations.*
 
----
+I'm always interested in connecting with professionals, analysts, and people who enjoy exploring the world of data and technology.
 
-## ◈ LET'S CONNECT
-
-<div align="center">
-
-I'm always interested in connecting with people passionate about data, technology, analytics, and innovation.
+<br/>
 
 <a href="https://www.linkedin.com/in/kamlesh-suthar-531077397">
-<img src="https://img.shields.io/badge/LinkedIn-Kamlesh_Suthar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+<img src="https://img.shields.io/badge/LET'S_CONNECT_ON_LINKEDIN-0F172A?style=for-the-badge&logo=linkedin&logoColor=38BDF8" />
 </a>
 
 <br/><br/>
 
-**Let's turn data into meaningful decisions.**
+**KAMLESH SUTHAR**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,50:172554,100:09090B&height=120&section=footer" width="100%" />
+<sub>DATA ANALYSIS · BUSINESS INTELLIGENCE · CONTINUOUS LEARNING</sub>
+
+<br/><br/>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0B1120&height=110&section=footer" />
 
 </div>
